@@ -1,5 +1,3 @@
-# Labels
-
 This table details the meaning the CindyJS project associates with the
 different labels for issues and pull requests on GitHub.
 Any new label should be added to this list with a suitable explanation.
